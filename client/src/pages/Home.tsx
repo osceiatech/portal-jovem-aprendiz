@@ -34,12 +34,12 @@ export default function Home() {
 
       <main className="flex-1">
         {/* Hero Section */}
-        <section className="py-20 md:py-32 bg-gradient-to-br from-primary/10 via-background to-background">
+        <section className="py-20 md:py-32 bg-[#0A1E3D] text-white">
           <div className="container">
             <div className="grid lg:grid-cols-2 gap-12 items-center">
               <div className="space-y-6">
                 <div className="inline-block">
-                  <span className="bg-primary/10 text-primary px-4 py-2 rounded-full text-sm font-medium">
+                  <span className="bg-primary/20 text-primary px-4 py-2 rounded-full text-sm font-medium">
                     🚀 Sua carreira começa aqui
                   </span>
                 </div>
@@ -47,40 +47,39 @@ export default function Home() {
                   Transforme seu futuro com o{" "}
                   <span className="text-primary">Jovem Aprendiz</span>
                 </h1>
-                <p className="text-xl text-muted-foreground">
+                <p className="text-xl text-white/90">
                   Conectamos jovens talentos com as melhores oportunidades do mercado. Cadastre-se agora e dê o
                   primeiro passo rumo ao sucesso profissional!
                 </p>
                 <div className="flex flex-col sm:flex-row gap-4">
-                  <Button size="lg" className="text-lg" onClick={() => setShowForm(true)}>
+                  <Button size="lg" className="text-lg bg-accent hover:bg-accent/90 text-white" onClick={() => setShowForm(true)}>
                     Começar Agora
                     <ArrowRight className="ml-2 h-5 w-5" />
                   </Button>
-                  <Button size="lg" variant="outline" className="text-lg">
+                  <Button size="lg" variant="outline" className="text-lg border-white text-white hover:bg-white/10">
                     Ver Vagas
                   </Button>
                 </div>
                 <div className="flex items-center gap-8 pt-4">
                   <div>
-                    <div className="text-3xl font-bold text-primary">500+</div>
-                    <div className="text-sm text-muted-foreground">Jovens Contratados</div>
+                    <div className="text-3xl font-bold text-accent">500+</div>
+                    <div className="text-sm text-white/80">Jovens Contratados</div>
                   </div>
                   <div>
-                    <div className="text-3xl font-bold text-primary">100+</div>
-                    <div className="text-sm text-muted-foreground">Empresas Parceiras</div>
+                    <div className="text-3xl font-bold text-accent">100+</div>
+                    <div className="text-sm text-white/80">Empresas Parceiras</div>
                   </div>
                   <div>
-                    <div className="text-3xl font-bold text-primary">95%</div>
-                    <div className="text-sm text-muted-foreground">Taxa de Satisfação</div>
+                    <div className="text-3xl font-bold text-accent">95%</div>
+                    <div className="text-sm text-white/80">Taxa de Satisfação</div>
                   </div>
                 </div>
               </div>
               <div className="relative">
-                <div className="absolute inset-0 bg-gradient-to-r from-primary/20 to-purple-500/20 rounded-3xl blur-3xl"></div>
                 <img
                   src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?w=800&h=600&fit=crop"
                   alt="Jovens trabalhando"
-                  className="relative rounded-2xl shadow-2xl w-full"
+                  className="rounded-2xl shadow-2xl w-full"
                 />
               </div>
             </div>
@@ -88,7 +87,7 @@ export default function Home() {
         </section>
 
         {/* Benefícios Section */}
-        <section id="beneficios" className="py-20 bg-muted/50">
+        <section id="beneficios" className="py-24 bg-secondary/30">
           <div className="container">
             <div className="text-center max-w-3xl mx-auto mb-16">
               <h2 className="text-3xl md:text-4xl font-bold mb-4">
@@ -173,7 +172,7 @@ export default function Home() {
                   image: "https://i.pravatar.cc/150?img=3",
                 },
               ].map((testimonial, index) => (
-                <Card key={index} className="border-2">
+                <Card key={index} className="border-2 border-accent">
                   <CardContent className="pt-6">
                     <div className="flex gap-1 mb-4">
                       {[...Array(5)].map((_, i) => (
@@ -196,13 +195,13 @@ export default function Home() {
         </section>
 
         {/* CTA Section */}
-        <section className="py-20 bg-primary text-primary-foreground">
+        <section className="py-20 bg-[#0A1E3D] text-white">
           <div className="container text-center">
             <h2 className="text-3xl md:text-4xl font-bold mb-4">Pronto para começar sua jornada?</h2>
             <p className="text-xl mb-8 opacity-90">
               Cadastre-se agora e tenha acesso às melhores oportunidades do mercado!
             </p>
-            <Button size="lg" variant="secondary" className="text-lg" onClick={() => setShowForm(true)}>
+            <Button size="lg" className="text-lg bg-accent hover:bg-accent/90 text-white" onClick={() => setShowForm(true)}>
               Cadastrar Agora
               <ArrowRight className="ml-2 h-5 w-5" />
             </Button>

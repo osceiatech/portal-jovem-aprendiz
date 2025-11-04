@@ -38,3 +38,11 @@
 - [ ] Configurar analytics
 - [ ] Testar em diferentes navegadores
 - [ ] Deploy no Vercel/Netlify
+
+### Fase 6: Adaptação de Identidade Visual OSCEIA
+- [x] Analisar site oficial da OSCEIA (www.osceia.org.br)
+- [x] Extrair paleta de cores oficial
+- [x] Identificar tipografia utilizada
+- [x] Adaptar componentes para seguir o estilo OSCEIA
+- [x] Ajustar espaçamentos e layout
+- [x] Validar consistência visual com o site principal
