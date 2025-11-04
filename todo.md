@@ -46,3 +46,7 @@
 - [x] Adaptar componentes para seguir o estilo OSCEIA
 - [x] Ajustar espaçamentos e layout
 - [x] Validar consistência visual com o site principal
+
+## Bugs Reportados
+
+- [x] Corrigir validações do formulário que estão rejeitando dados válidos (nome, email, telefone)

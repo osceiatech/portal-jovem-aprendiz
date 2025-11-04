@@ -13,16 +13,16 @@ import { toast } from "sonner";
 
 // Schema de validação para cada etapa
 const step1Schema = z.object({
-  nome: z.string().min(3, "Nome deve ter pelo menos 3 caracteres"),
+  nome: z.string().min(3, "Nome deve ter pelo menos 3 caracteres").max(100, "Nome muito longo"),
   email: z.string().email("Email inválido"),
-  telefone: z.string().min(10, "Telefone inválido"),
+  telefone: z.string().regex(/^\(?\d{2}\)?\s?\d{4,5}-?\d{4}$/, "Telefone inválido. Use o formato: (62) 98555-0258"),
 });
 
 const step2Schema = z.object({
   dataNascimento: z.string().min(1, "Data de nascimento é obrigatória"),
-  cep: z.string().min(8, "CEP inválido"),
+  cep: z.string().regex(/^\d{5}-?\d{3}$/, "CEP inválido. Use o formato: 74000-000"),
   cidade: z.string().min(2, "Cidade é obrigatória"),
-  estado: z.string().min(2, "Estado é obrigatório"),
+  estado: z.string().length(2, "Estado deve ter 2 letras (ex: GO)"),
 });
 
 const step3Schema = z.object({
